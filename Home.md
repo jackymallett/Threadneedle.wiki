@@ -2,7 +2,7 @@ Threadneedle is an Agent Based Economic Simulation Framework based on a double e
 
 The initial rational for Threadneedle was that as there was considerable confusion about how the banking system operates, an accurate simulation would at least help clear this up. Besides, nobody else seemed to have ever built a double entry simulation of banking, which is as good a reason as any. Subsequently we have realised that double entry book keeping is to all intents and purposes the atomic level of the modern financial system's structure, and so that by creating economic simulations rooted in this level of detail we can bring a much more scientifically grounded approach to the problem of analysing and troubleshooting economic systems.
 
-It also turns out to be embarrassingly easy to disprove a rather large amount of economic theory, even with very simple simulated economies and banking systems. However we've also come to the conclusion that reading economic theory is a bit like watching a group of blind men play darts. Sooner or later they'll hit any number you ask them to.
+It also turns out to be embarrassingly easy to disprove a rather large amount of economic theory, even with very simple simulated economies and banking systems. 
 
 ### Funding
 
