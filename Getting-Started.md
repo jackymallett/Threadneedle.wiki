@@ -7,6 +7,12 @@
    * Unix/Linux derivatives: ./build
    * Windows : build.bat  - may need to be edited to have correct path to JDK
 
+### Java Downloads - Choose depending on platform
+
+[Oracle Java 14.0.1][https://www.oracle.com/java/technologies/javase-jdk14-downloads.html]
+
+[Java FX SDK][https://gluonhq.com/products/javafx/]
+
 ### Full Instructions
 
 This guide assumes a reasonable background in development and programming, and some familiarity with the Linux/MacOS command line. Although java experience is not required to create simulations - simple ones can be made purely from the GUI, creating your own Agents or modifying the behaviours of existing agents does require some Java, or general programming, knowledge, or at least a willingness to learn those things.
