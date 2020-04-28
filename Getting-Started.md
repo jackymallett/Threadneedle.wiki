@@ -1,7 +1,8 @@
 ### TLDR
 
 1. Clone Threadneedle from this github repository
-2. Make sure the latest Java JDK is installed (Java 8)
+2. Make sure the latest Java JDK is installed (Java 14.0.1)
+3. Similarly install JavaFX 
 3. Build and Run - change into the Threadneedle directory
    * Unix/Linux derivatives: ./build
    * Windows : build.bat  - may need to be edited to have correct path to JDK
@@ -10,7 +11,7 @@
 
 This guide assumes a reasonable background in development and programming, and some familiarity with the Linux/MacOS command line. Although java experience is not required to create simulations - simple ones can be made purely from the GUI, creating your own Agents or modifying the behaviours of existing agents does require some Java, or general programming, knowledge, or at least a willingness to learn those things.
 
-### Downloading, Compiling and Running Threadneedle.
+### Downloading, Compiling and Running Threadneedle. Java 8
 
 You will need to install the Java 8 development kit (update 25 or later), which can be downloaded from Oracle:
 
