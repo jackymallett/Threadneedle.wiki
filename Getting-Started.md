@@ -15,6 +15,12 @@
 
  [Java FX SDK](https://gluonhq.com/products/javafx/)
 
+For example, on OSX:
+
+Move the javafx directory that you have downloaded from the above, here javafx-sdk-11.0.2, to /usr/local
+
+Update the build file to have the correct path/version to the above.
+
 ### Full Instructions
 
 This guide assumes a reasonable background in development and programming, and some familiarity with the Linux/MacOS command line. Although java experience is not required to create simulations - simple ones can be made purely from the GUI, creating your own Agents or modifying the behaviours of existing agents does require some Java, or general programming, knowledge, or at least a willingness to learn those things.
