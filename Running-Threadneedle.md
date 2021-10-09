@@ -1,4 +1,4 @@
-From the top Threadneedle directory on the command line, the build script will compile and run Threadneedle, and the run script will run without compiling. Both take additional command line options as follows:
+From the top Threadneedle directory using the command line, the build script will compile and run Threadneedle, and the run script will run without compiling. Both take additional command line options as follows:
 
 * Build and run Threadneedle
     * ./build 
