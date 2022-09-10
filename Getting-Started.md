@@ -3,7 +3,7 @@
 1. Clone Threadneedle from this github repository
 2. Make sure the latest Java JDK is installed (Java 18.0.1)
 3. Similarly install JavaFX version 18 (https://gluonhq.com/products/javafx/)
-3.1 Note that the path of where JavaFX is installed must match the setting in ./build
+   + the path where JavaFX is installed must match the setting in ./build
 4. Build and Run Threadneedle - change into the Threadneedle directory
    * Unix/Linux derivatives: ./build
    * Windows : build.bat  - may need to be edited to have correct path to the JDK and JavaFX
