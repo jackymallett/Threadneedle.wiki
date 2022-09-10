@@ -10,11 +10,11 @@
 
 ### Java Downloads - Choose depending on platform
 
- [Oracle Java 14.0.1](https://www.oracle.com/java/technologies/javase-jdk14-downloads.html)
+ [Oracle Java 18.0.2](https://www.oracle.com/java/technologies/downloads/)
 
  Note: You will need to move the Java FX directory to the right local directory and change either build (Linux/OSX) or build.bat (Windows) appropriately.
 
- [Java FX SDK](https://gluonhq.com/products/javafx/)
+ [Java FX SDK (to match java version](https://gluonhq.com/products/javafx/)
 
 For example, on OSX:
 
