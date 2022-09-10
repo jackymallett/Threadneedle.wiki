@@ -1,9 +1,10 @@
 ### TLDR
 
 1. Clone Threadneedle from this github repository
-2. Make sure the latest Java JDK is installed (Java 17.0.1)
-3. Similarly install JavaFX (https://gluonhq.com/products/javafx/)
-3. Build and Run Threadneedle - change into the Threadneedle directory
+2. Make sure the latest Java JDK is installed (Java 18.0.1)
+3. Similarly install JavaFX version 18 (https://gluonhq.com/products/javafx/)
+3.1 Note that the path of where JavaFX is installed must match the setting in ./build
+4. Build and Run Threadneedle - change into the Threadneedle directory
    * Unix/Linux derivatives: ./build
    * Windows : build.bat  - may need to be edited to have correct path to the JDK and JavaFX
 
@@ -17,7 +18,7 @@
 
 For example, on OSX:
 
-Move the javafx directory that you have downloaded from the above, here javafx-sdk-11.0.2, to /usr/local
+Move the javafx directory that you have downloaded from the above, latest tested version is javafx-sdk-18.0.2 with java 18, to /usr/local
 
 Update the build file to have the correct path/version to the above.
 
@@ -25,17 +26,17 @@ Update the build file to have the correct path/version to the above.
 
 This guide assumes a reasonable background in development and programming, and some familiarity with the Linux/MacOS command line. Although java experience is not required to create simulations - simple ones can be made purely from the GUI, creating your own Agents or modifying the behaviours of existing agents does require some Java, or general programming, knowledge, or at least a willingness to learn those things.
 
-### Downloading, Compiling and Running Threadneedle. Java 8
+### Downloading, Compiling and Running Threadneedle. Java 18
 
-You will need to install the Java 8 development kit (update 25 or later), which can be downloaded from Oracle:
+You will need to install the Java 18 development kit which can be downloaded from Oracle:
 
- [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html)
+ [Java JDK](https://www.oracle.com/java/technologies/downloads/)
 
 and the git source code control system, graphical clients for which can be found at:
 
  [Github Clients](https://git-scm.com/download/gui/linux). 
 
-Threadneedle is run via command line scripts. If you are using a Microsoft Windows operating system you may find it easier to use a Linux like command line environment such as [Cygwin](https://www.cygwin.com/) or Windows 10 bash (available Summer 2016). 
+Threadneedle is run via command line scripts. If you are using a Microsoft Windows operating system you may find it easier to use a Linux like command line environment such as [Cygwin](https://www.cygwin.com/) or the Windows Linux environment. 
 
 ### Download
 
